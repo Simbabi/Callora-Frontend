@@ -4,9 +4,9 @@
   "version": "0.0.1",
   "type": "module",
   "scripts": {
-    "dev": "node initiate && vite",
+    "dev": "node init && node initiate && vite",
     "test": "vitest",
-    "build": "node initiate && tsc -b && vite build",
+    "build": "node init && node initiate && tsc -b && vite build",
     "preview": "vite preview",
     "test:coverage": "vitest run --coverage"
   },
